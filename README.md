@@ -10,8 +10,8 @@ Projeto desenvolvido para apresentar a cultura do skate, aulas e evolução dos 
 
 Criar uma experiência visual moderna para divulgação de aulas de skate, fortalecendo a cultura skate e aproximando novos alunos do esporte.
 
-📸 Sobre
-
 Projeto criado por Mateus Macedo com foco em skate, desenvolvimento pessoal e cultura urbana. 
+
+📸 Sobre:
 
 <img width="442" height="826" alt="image" src="https://github.com/user-attachments/assets/0564a161-68fc-4824-868e-634d264c6449" />
