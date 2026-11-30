@@ -68,11 +68,10 @@ a { color: inherit; }
 /* ── CURSOR ── */
 #cursor {
   position: fixed; top: 0; left: 0;
-  width: 26px;
-  border: 2px solid var(--cone);
+  width: 1px; height: 1px;
   border-radius: 50%;
   pointer-events: none;
-  z-index: 1000;
+  z-index: 1;
   opacity: 0;
   transform: translate3d(-100px, -100px, 0);
   transition: opacity .2s, width .18s, height .18s, background .18s, margin .18s;
@@ -80,8 +79,7 @@ a { color: inherit; }
 }
 #cursor.active { opacity: 1; }
 #cursor.hover {
-  width: 54px; height: 54px; margin: -27px 0 0 -27px;
-  background: rgba(255, 90, 0, .22);
+  background: rgba(0, 0, 0, 0.22);
 }
 @media (hover: none), (pointer: coarse) { #cursor { display: none; } }
 
