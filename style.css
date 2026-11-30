@@ -68,7 +68,7 @@ a { color: inherit; }
 /* ── CURSOR ── */
 #cursor {
   position: fixed; top: 0; left: 0;
-  width: 26px; height: 26px;
+  width: 26px;
   border: 2px solid var(--cone);
   border-radius: 50%;
   pointer-events: none;
